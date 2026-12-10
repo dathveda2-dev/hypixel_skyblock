@@ -1,4 +1,4 @@
-package com.necroclient.autoexperiments.fishing
+package com.necroclient.autoutils.fishing
 
 import net.minecraft.client.Minecraft
 import net.minecraft.client.gui.GuiGraphicsExtractor

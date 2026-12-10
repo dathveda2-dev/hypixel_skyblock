@@ -1,4 +1,4 @@
-package com.necroclient.autoexperiments.fishing
+package com.necroclient.autoutils.fishing
 
 /**
  * Immutable configuration snapshot passed into [AutoFishingEngine.tick] each client tick.

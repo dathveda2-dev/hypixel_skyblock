@@ -1,18 +1,18 @@
-package com.necroclient.autoexperiments;
+package com.necroclient.autoutils;
 
 import com.necroclient.api.NecroAddon;
 import com.necroclient.api.NecroAddonRegistry;
-import com.necroclient.autoexperiments.fishing.NecroAutoFishingFeature;
+import com.necroclient.autoutils.fishing.NecroAutoFishingFeature;
 import com.necroclient.module.Module;
 import com.necroclient.module.ModuleCategory;
 import com.necroclient.module.setting.BoolSetting;
 import com.necroclient.module.setting.SliderSetting;
 
 /**
- * NecroClient addon hook for AutoExperiments.
+ * NecroClient addon hook for AutoUtils.
  * Automatically discovered via "necroclient-addon" entrypoint and registered in NecroClient's ClickGUI.
  */
-public final class NecroAutoExperimentsAddon implements NecroAddon {
+public final class NecroAutoUtilsAddon implements NecroAddon {
     private Module autoExp;
     private BoolSetting chronomatron;
     private BoolSetting ultrasequencer;
@@ -25,15 +25,15 @@ public final class NecroAutoExperimentsAddon implements NecroAddon {
 
     @Override
     public String getAddonId() {
-        return "autoexperiments";
+        return "autoutils";
     }
 
     @Override
     public void onRegister(NecroAddonRegistry registry) {
-        AutoExperimentsMod.markHookedByNecroClient();
+        AutoUtilsMod.markHookedByNecroClient();
 
         autoExp = registry.registerModule(new Module(
-            "AutoExperiments",
+            "AutoUtils",
             "Auto-solves Chronomatron & Ultrasequencer and fails/stops once max +3 Superpairs clicks are reached",
             ModuleCategory.CLIENT,
             true

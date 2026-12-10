@@ -1,4 +1,4 @@
-package com.necroclient.autoexperiments;
+package com.necroclient.autoutils;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.screens.inventory.AbstractContainerScreen;

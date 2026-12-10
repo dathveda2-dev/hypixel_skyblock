@@ -1,4 +1,4 @@
-package com.necroclient.autoexperiments.fishing
+package com.necroclient.autoutils.fishing
 
 import com.mojang.brigadier.CommandDispatcher
 import com.necroclient.api.NecroAddonRegistry

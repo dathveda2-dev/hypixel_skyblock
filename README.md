@@ -23,7 +23,7 @@ flowchart TB
 
     subgraph Addons["Standalone & Coupled Fabric Mods"]
         IM["IllegalMap (v1.0.0)\nCore-Hash Room Scanner"]
-        AE["AutoExperiments (v1.1.0)\nJava + Kotlin Fishing & Solvers"]
+        AE["AutoUtils (v1.1.0)\nJava + Kotlin Fishing & Solvers"]
         CT["ChatTriggers26 (v1.0.0)\nSandboxed JS Runtime"]
         NT["NecroTurbo (v1.0.0)\nMixin Render Culling"]
         NM["NecroNetMonitor (v1.0.0)\nNetty Packet Telemetry"]
@@ -58,7 +58,7 @@ flowchart TB
 | **IllegalMap** | `1.0.0` | Java 25, Chunk Grid Scanner | Standalone Dungeons minimap with exact vertical column core-hash room matching | [IllegalMap/README.md](IllegalMap/README.md) |
 | **ChatTriggers26** | `1.0.0` | Java 25, Sandboxed JS | Clean-room, anti-RAT sandboxed ChatTriggers 2.x/3.x compatibility layer for MC 26.2 | [ChatTriggers26/README.md](ChatTriggers26/README.md) |
 | **NecroNetMonitor** | `1.0.0` | Kotlin 2.4, Mixins, **Rust** | Read-only Netty S2C/C2S packet telemetry, TPS/MSPT jitter, sparklines & Rust TUI viewer | [NecroNetMonitor/README.md](NecroNetMonitor/README.md) |
-| **AutoExperiments** | `1.1.0` | Java 25 + Kotlin 2.4 | Chronomatron & Ultrasequencer solvers + Kotlin AutoFishing state machine (Slug mode, Sea Creature alerts) | [AutoExperiments/README.md](AutoExperiments/README.md) |
+| **AutoUtils** | `1.1.0` | Java 25 + Kotlin 2.4 | Chronomatron & Ultrasequencer solvers + Kotlin AutoFishing state machine (Slug mode, Sea Creature alerts) | [AutoUtils/README.md](AutoUtils/README.md) |
 | **NecroTurbo** | `1.0.0` | Java 25, 8 Render Mixins | Entity/BlockEntity/Particle/Cloud/Weather culling and frame-pacing optimizations | [NecroTurbo/README.md](NecroTurbo/README.md) |
 
 ---
@@ -71,7 +71,7 @@ flowchart TB
 
 ### 2. Extensible `NecroAddon` SPI (`necroclient-addon`)
 - `NecroClient` exposes `NecroAddon` and `NecroAddonRegistry` via Fabric's custom entrypoint mechanism.
-- Sibling mods (`IllegalMap`, `AutoExperiments`, `ChatTriggers26`, `NecroNetMonitor`, `NecroTurbo`) run **100% standalone** when installed solo, and automatically register their settings, toggles, and draggable HUD panels into `NecroClickGuiScreen` and `HudEditScreen` when `NecroClient` is present.
+- Sibling mods (`IllegalMap`, `AutoUtils`, `ChatTriggers26`, `NecroNetMonitor`, `NecroTurbo`) run **100% standalone** when installed solo, and automatically register their settings, toggles, and draggable HUD panels into `NecroClickGuiScreen` and `HudEditScreen` when `NecroClient` is present.
 
 ### 3. Biomechanical Camera Physics & 3D Voxel Pathfinding (`Scriptworks`)
 - **Zero-Packet Input Emulation (`KeyController.java`)**: Drives native Minecraft `KeyMapping` states rather than fabricating movement packets.
@@ -100,7 +100,7 @@ Ready-to-drop Fabric 26.2 JARs and assets are included in this repository:
   - `illegalmap-1.0.0.jar`
   - `chattriggers26-1.0.0.jar`
   - `necronetmonitor-1.0.0.jar`
-  - `autoexperiments-1.1.0.jar`
+  - `autoutils-1.1.0.jar`
   - `necroturbo-1.0.0.jar`
 - **`resourcepacks/`**
   - `NecroEmerald_Pack.zip` — Custom dark-obsidian & neon-emerald HUD/crosshair resource pack.

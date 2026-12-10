@@ -17,7 +17,7 @@ dependencies {
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 	implementation "net.fabricmc:fabric-language-kotlin:${project.fabric_kotlin_version}"
-	compileOnly files("../NecroClient/build/libs/necroclient-1.1.0.jar")
+	compileOnly files("../releases/necroclient-1.1.0.jar")
 }
 
 processResources {

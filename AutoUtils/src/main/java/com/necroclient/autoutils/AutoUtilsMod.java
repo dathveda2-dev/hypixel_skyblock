@@ -1,6 +1,6 @@
-package com.necroclient.autoexperiments;
+package com.necroclient.autoutils;
 
-import com.necroclient.autoexperiments.fishing.NecroAutoFishingFeature;
+import com.necroclient.autoutils.fishing.NecroAutoFishingFeature;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback;
 import net.fabricmc.fabric.api.client.command.v2.ClientCommands;
@@ -9,11 +9,11 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 
 /**
- * Standalone Fabric 26.2 entrypoint for AutoExperiments.
- * Automatically yields to NecroAutoExperimentsAddon when NecroClient is installed.
+ * Standalone Fabric 26.2 entrypoint for AutoUtils.
+ * Automatically yields to NecroAutoUtilsAddon when NecroClient is installed.
  */
-public class AutoExperimentsMod implements ClientModInitializer {
-    public static final String MOD_ID = "autoexperiments";
+public class AutoUtilsMod implements ClientModInitializer {
+    public static final String MOD_ID = "autoutils";
 
     private static volatile boolean hookedIntoNecroClient = false;
     private static boolean standaloneEnabled = true;

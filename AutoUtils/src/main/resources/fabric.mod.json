@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "autoexperiments",
+  "id": "autoutils",
   "version": "${version}",
-  "name": "AutoExperiments",
-  "description": "Hypixel SkyBlock plugin for NecroClient: AutoExperiments solver (Chronomatron & Ultrasequencer) + Kotlin AutoFishing suite with Hypixel bite detection, slug mode, anti-AFK, sea creature alerts, and live HUD.",
+  "name": "AutoUtils",
+  "description": "Hypixel SkyBlock utilities for Fabric 26.2 & NecroClient: AutoExperiments solver (Chronomatron & Ultrasequencer) + Kotlin AutoFishing suite with Hypixel bite detection, slug mode, anti-AFK, sea creature alerts, and live HUD.",
   "authors": [
     "NecroClient"
   ],
@@ -11,10 +11,10 @@
   "environment": "client",
   "entrypoints": {
     "client": [
-      "com.necroclient.autoexperiments.AutoExperimentsMod"
+      "com.necroclient.autoutils.AutoUtilsMod"
     ],
     "necroclient-addon": [
-      "com.necroclient.autoexperiments.NecroAutoExperimentsAddon"
+      "com.necroclient.autoutils.NecroAutoUtilsAddon"
     ]
   },
   "depends": {
