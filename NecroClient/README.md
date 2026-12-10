@@ -19,10 +19,12 @@ A deep-black & neon-green client-side Fabric mod for **Minecraft 26.2** (Java 25
 - **CustomExplosions & ExplosionAudio (`SOUNDS` tab)**: 3D plasma nova / necro pulse / void implosion animations replacing vanilla explosion smoke, paired with synthesized **crystal klimpering** explosion sounds, adjustable loudness, pitch, and independent visual/audio distance controls.
 - **HitSparks, HitSounds, SoundMixer** (live Master Volume + SkyBlock Enderman/Wither/Portal/Thunder mutes), **SkeletonWings, ClientCosmetics, CleanCamera, Viewmodel, CustomCrosshair**.
 
-### HUD & UI
+### HUD, UI & Extensible Addon API
 - **MajorEnemyHUD**: Top-center boss/major-enemy tracker locked onto the biggest Slayer, Dungeon/Crimson Boss, Miniboss, or combat target you're fighting, with real SkyBlock HP parsing (`k` / `M` / `B`).
 - **TargetHUD**: Combat target card with animated HP bar, distance, and real SkyBlock HP formatting.
+- **HudEditScreen**: Interactive drag-and-drop HUD layout editor supporting both built-in HUD elements and external addon panels.
 - **NecroClickGuiScreen**: Draggable 6-tab ClickGUI (`WORLD`, `VISUALS`, `SOUNDS`, `HUD`, `THEME`, `CLIENT`) replacing the ESC menu (also accessible via `Right Shift` or `/necro`).
+- **NecroAddon SPI (`api/NecroAddon.java`, `api/NecroAddonRegistry.java`)**: Extensible `necroclient-addon` Fabric entrypoint allowing sibling mods (`IllegalMap`, `AutoExperiments`, `ChatTriggers26`, `NecroNetMonitor`, `NecroTurbo`) to register modules, settings, and HUD panels directly into NecroClient.
 - **NecroHotbar, NecroBossBar, Tooltips, Keystrokes, ModuleList, EffectDistance**.
 
 ## Commands
@@ -54,7 +56,7 @@ Or with a specific JDK 25 installation:
 ```bash
 JAVA_HOME=/path/to/graalvm-25 ./gradlew build -x test
 ```
-The compiled mod JAR will be output to `build/libs/necroclient-1.0.0.jar`.
+The compiled mod JAR will be output to `build/libs/necroclient-1.1.0.jar`.
 
 ## License
 Licensed under the [MIT License](LICENSE).
