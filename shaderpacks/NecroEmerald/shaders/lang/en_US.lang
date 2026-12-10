@@ -1,0 +1,4 @@
+option.ENABLE_SHADOWS=Cast Shadows
+option.ENABLE_SHADOWS.comment=Toggle real-time cast shadows (disable for maximum FPS)
+option.ENABLE_BLOOM=Emerald Bloom
+option.ENABLE_BLOOM.comment=Toggle soft emerald glow pass (off keeps crystals razor-sharp)

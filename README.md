@@ -104,6 +104,8 @@ Ready-to-drop Fabric 26.2 JARs and assets are included in this repository:
   - `necroturbo-1.0.0.jar`
 - **`resourcepacks/`**
   - `NecroEmerald_Pack.zip` — Custom dark-obsidian & neon-emerald HUD/crosshair resource pack.
+- **`shaderpacks/`**
+  - `NecroEmerald/` (`NecroEmerald_Shader.zip`) — Custom Iris/Vulkan-compatible emerald atmosphere shader pack.
 
 ---
 
