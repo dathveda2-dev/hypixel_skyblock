@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "necronetmonitor",
+  "version": "${version}",
+  "name": "NecroNetMonitor",
+  "description": "Read-only client/server network telemetry and protocol inspector for Fabric 26.2 & NecroClient, featuring live S2C/C2S packet rates, payload sizes, TPS/MSPT jitter, ping, bandwidth sparklines, and optional localhost UDP/TCP streaming to a Rust TUI/CLI viewer.",
+  "authors": [
+    "NecroClient"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      {
+        "adapter": "kotlin",
+        "value": "com.necroclient.netmonitor.NecroNetMonitorMod"
+      }
+    ],
+    "necroclient-addon": [
+      {
+        "adapter": "kotlin",
+        "value": "com.necroclient.netmonitor.NecroNetMonitorAddon"
+      }
+    ]
+  },
+  "mixins": [
+    "necronetmonitor.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=1.14.2+kotlin.2.4.21"
+  },
+  "suggests": {
+    "necroclient": "*"
+  }
+}

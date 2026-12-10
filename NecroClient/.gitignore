@@ -1,0 +1,21 @@
+# Gradle & Fabric Loom cache (contains Mojang binaries - never commit)
+.gradle/
+build/
+run/
+local.properties
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
+hs_err_pid*.log

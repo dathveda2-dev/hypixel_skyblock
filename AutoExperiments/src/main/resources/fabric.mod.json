@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "autoexperiments",
+  "version": "${version}",
+  "name": "AutoExperiments",
+  "description": "Hypixel SkyBlock plugin for NecroClient: AutoExperiments solver (Chronomatron & Ultrasequencer) + Kotlin AutoFishing suite with Hypixel bite detection, slug mode, anti-AFK, sea creature alerts, and live HUD.",
+  "authors": [
+    "NecroClient"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.necroclient.autoexperiments.AutoExperimentsMod"
+    ],
+    "necroclient-addon": [
+      "com.necroclient.autoexperiments.NecroAutoExperimentsAddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*",
+    "fabric-language-kotlin": ">=1.14.2+kotlin.2.4.21"
+  },
+  "suggests": {
+    "necroclient": "*"
+  }
+}

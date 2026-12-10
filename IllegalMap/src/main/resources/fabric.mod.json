@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "illegalmap",
+  "version": "${version}",
+  "name": "IllegalMap",
+  "description": "Standalone Hypixel SkyBlock dungeon map with exact room core-hash pre-scanning. Automatically hooks into NecroClient when installed.",
+  "authors": [
+    "NecroClient"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.necroclient.illegalmap.IllegalMapMod"
+    ],
+    "necroclient-addon": [
+      "com.necroclient.illegalmap.NecroIllegalMapAddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "necroclient": "*"
+  }
+}

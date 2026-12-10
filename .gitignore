@@ -1,0 +1,26 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+
+# Rust build artifacts
+target/
+
+# IDE & Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Vault / local index
+.vault_index/
+
+# OS & Temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

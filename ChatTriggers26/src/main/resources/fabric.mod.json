@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "chattriggers26",
+  "version": "${version}",
+  "name": "ChatTriggers 26.2",
+  "description": "Clean, sandboxed, Vulkan+OpenGL-native JavaScript scripting engine for Minecraft 26.2 with a ChatTriggers 2.x/3.x compatibility layer. Zero telemetry, anti-RAT sandboxed.",
+  "authors": [
+    "NecroClient"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.necroclient.ct26.ChatTriggers26Mod"
+    ],
+    "necroclient-addon": [
+      "com.necroclient.ct26.NecroCtAddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "necroclient": "*"
+  }
+}

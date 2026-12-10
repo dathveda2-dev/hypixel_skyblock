@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.necroclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MinecraftPauseMixin",
+    "BossHealthOverlayMixin",
+    "AbstractButtonMixin",
+    "AbstractSliderButtonMixin",
+    "TitleScreenMixin",
+    "TooltipRenderUtilMixin",
+    "GameRendererMixin",
+    "ScreenEffectRendererMixin",
+    "ItemInHandRendererMixin",
+    "PlayerInfoMixin",
+    "LivingEntityMixin",
+    "EntityMixin",
+    "ClientPacketListenerMixin",
+    "AbstractContainerScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

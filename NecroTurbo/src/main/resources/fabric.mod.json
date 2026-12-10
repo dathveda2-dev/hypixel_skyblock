@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "necroturbo",
+  "version": "${version}",
+  "name": "NecroTurbo",
+  "description": "Aggressive, fully-configurable FPS & SkyBlock culling engine (Motion Detail Drop, Half-Frame Interleaving, ArmorStand/Skull/Nametag/Shadow/Particle Culling). Automatically hooks into NecroClient.",
+  "authors": [
+    "NecroClient"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.necroclient.necroturbo.NecroTurboMod"
+    ],
+    "necroclient-addon": [
+      "com.necroclient.necroturbo.NecroTurboAddon"
+    ]
+  },
+  "mixins": [
+    "necroturbo.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "necroclient": "*"
+  }
+}

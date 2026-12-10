@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.necroclient.netmonitor.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ConnectionMixin",
+    "PacketDecoderMixin",
+    "PacketEncoderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

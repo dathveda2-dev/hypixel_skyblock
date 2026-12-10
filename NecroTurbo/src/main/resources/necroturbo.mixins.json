@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.necroclient.necroturbo.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "BlockEntityRenderDispatcherMixin",
+    "CloudRendererMixin",
+    "EntityRenderDispatcherMixin",
+    "EntityRendererMixin",
+    "FramerateLimitTrackerMixin",
+    "GameRendererMixin",
+    "ParticleEngineMixin",
+    "WeatherEffectRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

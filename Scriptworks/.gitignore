@@ -1,0 +1,19 @@
+# Gradle & Build Artifacts
+.gradle/
+build/
+
+# IDE & Editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS & Temp files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

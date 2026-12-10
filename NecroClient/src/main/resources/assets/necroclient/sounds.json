@@ -1,0 +1,10 @@
+{
+  "crystal_explosion": {
+    "subtitle": "Crystal explosion",
+    "sounds": [
+      { "name": "necroclient:crystal_explosion_1", "volume": 1.0, "pitch": 1.0 },
+      { "name": "necroclient:crystal_explosion_2", "volume": 1.0, "pitch": 1.0 },
+      { "name": "necroclient:crystal_explosion_3", "volume": 1.0, "pitch": 1.0 }
+    ]
+  }
+}
