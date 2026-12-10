@@ -19,6 +19,7 @@ public class AutoUtilsMod implements ClientModInitializer {
     private static boolean standaloneEnabled = true;
     private static boolean standaloneCloseOnMax = false;
     private static int standaloneSerums = 0;
+    private static boolean standaloneAutoMelody = false;
 
     public static void markHookedByNecroClient() {
         hookedIntoNecroClient = true;
@@ -52,11 +53,23 @@ public class AutoUtilsMod implements ClientModInitializer {
                 )
             );
             NecroAutoFishingFeature.registerCommands(dispatcher, () -> hookedIntoNecroClient);
+            dispatcher.register(ClientCommands.literal("automelody")
+                .executes(ctx -> {
+                    standaloneAutoMelody = !standaloneAutoMelody;
+                    HarpSolver.setEnabled(standaloneAutoMelody);
+                    sendChat("§8[§aAutoUtils§8] §fAutoMelody (Harp): "
+                        + (standaloneAutoMelody ? "§aEnabled" : "§cDisabled")
+                        + (hookedIntoNecroClient ? " §7(Configure in NecroClient GUI)" : ""));
+                    return 1;
+                })
+            );
         });
 
         ClientTickEvents.END_CLIENT_TICK.register(mc -> {
             NecroAutoFishingFeature.tickStandalone(mc, hookedIntoNecroClient);
             if (hookedIntoNecroClient) return;
+            HarpSolver.setEnabled(standaloneAutoMelody);
+            HarpSolver.tick(mc);
             if (!standaloneEnabled) {
                 ExperimentSolver.reset();
                 return;

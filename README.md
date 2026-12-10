@@ -58,7 +58,7 @@ flowchart TB
 | **IllegalMap** | `1.0.0` | Java 25, Chunk Grid Scanner | Standalone Dungeons minimap with exact vertical column core-hash room matching | [IllegalMap/README.md](IllegalMap/README.md) |
 | **ChatTriggers26** | `1.0.0` | Java 25, Sandboxed JS | Clean-room, anti-RAT sandboxed ChatTriggers 2.x/3.x compatibility layer for MC 26.2 | [ChatTriggers26/README.md](ChatTriggers26/README.md) |
 | **NecroNetMonitor** | `1.0.0` | Kotlin 2.4, Mixins, **Rust** | Read-only Netty S2C/C2S packet telemetry, TPS/MSPT jitter, sparklines & Rust TUI viewer | [NecroNetMonitor/README.md](NecroNetMonitor/README.md) |
-| **AutoUtils** | `1.1.0` | Java 25 + Kotlin 2.4 | Chronomatron & Ultrasequencer solvers + Kotlin AutoFishing state machine (Slug mode, Sea Creature alerts) | [AutoUtils/README.md](AutoUtils/README.md) |
+| **AutoUtils** | `1.1.0` | Java 25 + Kotlin 2.4 | Chronomatron, Ultrasequencer & Harp (`AutoMelody`) solvers + Kotlin AutoFishing state machine (Slug mode, Sea Creature alerts) | [AutoUtils/README.md](AutoUtils/README.md) |
 | **NecroTurbo** | `1.0.0` | Java 25, 8 Render Mixins | Entity/BlockEntity/Particle/Cloud/Weather culling and frame-pacing optimizations | [NecroTurbo/README.md](NecroTurbo/README.md) |
 
 ---

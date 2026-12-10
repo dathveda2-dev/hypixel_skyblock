@@ -3,7 +3,7 @@
   "id": "autoutils",
   "version": "${version}",
   "name": "AutoUtils",
-  "description": "Hypixel SkyBlock utilities for Fabric 26.2 & NecroClient: AutoExperiments solver (Chronomatron & Ultrasequencer) + Kotlin AutoFishing suite with Hypixel bite detection, slug mode, anti-AFK, sea creature alerts, and live HUD.",
+  "description": "Hypixel SkyBlock utilities for Fabric 26.2 & NecroClient: AutoExperiments solver (Chronomatron & Ultrasequencer), AutoMelody (Harp solver), and Kotlin AutoFishing suite with Hypixel bite detection, slug mode, anti-AFK, sea creature alerts, and live HUD.",
   "authors": [
     "NecroClient"
   ],
@@ -17,6 +17,9 @@
       "com.necroclient.autoutils.NecroAutoUtilsAddon"
     ]
   },
+  "mixins": [
+    "autoutils.mixins.json"
+  ],
   "depends": {
     "fabricloader": ">=0.19.3",
     "minecraft": "~26.2",

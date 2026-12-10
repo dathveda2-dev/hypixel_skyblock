@@ -12,6 +12,9 @@ A hybrid **Java + Kotlin** Fabric client utility mod for **Minecraft 26.2** comb
 - **Experimentation Solver (`ExperimentSolver.java`)**
   - Solves **Chronomatron** and **Ultrasequencer** container GUIs by tracking slot state transitions and sequence indices.
   - Supports standalone mode as well as live toggle/status integration inside NecroClient's ClickGUI.
+- **Harp / AutoMelody Solver (`HarpSolver.java` + `ClientPacketListenerMixin.java`)**
+  - Auto-clicks Harp notes (`Harp - ` GUIs) with sub-tick `handleContainerSetSlot` & `handleContainerContent` packet hooks plus tick fallback.
+  - Toggleable via `/automelody` standalone or `AutoMelody` inside NecroClient's `AutoUtils` module.
 - **Kotlin AutoFishing Suite (`fishing/`)**
   - `AutoFishingEngine.kt` — State-machine fishing loop with Hypixel bobber/bite detection, **Slug mode** delay handling, anti-AFK micro-movements, weapon-swap combat support, and Sea Creature alert hooks.
   - `AutoFishingConfig.kt` — Persisted configuration for timings, detection thresholds, and alert behavior.

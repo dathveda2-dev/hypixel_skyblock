@@ -117,7 +117,6 @@ public final class ModuleManager {
     public final BoolSetting shadyGhostBlocks;
     public final BoolSetting shadyStonkless;
     public final BoolSetting shadyAutoCloseChest;
-    public final BoolSetting shadyAutoMelody;
     public final BoolSetting shadyTerminalSolvers;
     public final BoolSetting shadyAutoTerminals;
     public final SliderSetting shadyTerminalDelay;
@@ -331,7 +330,6 @@ public final class ModuleManager {
         shadyGhostBlocks = shadyAddons.addSetting(new BoolSetting("GhostBlocks", "Press G to ghost targeted block client-side", false));
         shadyStonkless = shadyAddons.addSetting(new BoolSetting("StonklessStonk", "Highlight secret chests/skulls while sneaking", false));
         shadyAutoCloseChest = shadyAddons.addSetting(new BoolSetting("AutoCloseChest", "Auto-close dungeon secret chests", false));
-        shadyAutoMelody = shadyAddons.addSetting(new BoolSetting("AutoMelody", "Auto-click Harp notes", false));
         shadyTerminalSolvers = shadyAddons.addSetting(new BoolSetting("TerminalSolvers", "Highlight F7/M7 terminal solutions", true));
         shadyAutoTerminals = shadyAddons.addSetting(new BoolSetting("AutoTerminals", "Auto-click solved terminal slots", false));
         shadyTerminalDelay = shadyAddons.addSetting(new SliderSetting("TermDelayMs", "Auto-terminal click delay (ms)", 130, 60, 350, 10));

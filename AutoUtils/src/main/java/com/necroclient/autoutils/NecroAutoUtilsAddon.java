@@ -22,6 +22,7 @@ public final class NecroAutoUtilsAddon implements NecroAddon {
     private SliderSetting ultraMax;
     private SliderSetting serumCount;
     private BoolSetting closeOnMax;
+    private BoolSetting autoMelody;
 
     @Override
     public String getAddonId() {
@@ -34,7 +35,7 @@ public final class NecroAutoUtilsAddon implements NecroAddon {
 
         autoExp = registry.registerModule(new Module(
             "AutoUtils",
-            "Auto-solves Chronomatron & Ultrasequencer and fails/stops once max +3 Superpairs clicks are reached",
+            "Auto-solves Chronomatron, Ultrasequencer, and Harp (AutoMelody)",
             ModuleCategory.CLIENT,
             true
         ));
@@ -46,8 +47,11 @@ public final class NecroAutoUtilsAddon implements NecroAddon {
         ultraMax = autoExp.addSetting(new SliderSetting("UltraMax", "Fail/stop after this Ultrasequencer round (+3 clicks at 9)", 9.0, 5.0, 20.0, 1.0));
         serumCount = autoExp.addSetting(new SliderSetting("Serums", "Metaphysical Serums consumed (lowers max round by 0-3)", 0.0, 0.0, 3.0, 1.0));
         closeOnMax = autoExp.addSetting(new BoolSetting("CloseOnMax", "Close GUI on max round (OFF = click wrong slot to fail)", false));
+        autoMelody = autoExp.addSetting(new BoolSetting("AutoMelody", "Auto-click Harp notes", false));
 
         registry.registerTickListener(mc -> {
+            HarpSolver.setEnabled(autoExp.isEnabled() && autoMelody.getValue());
+            HarpSolver.tick(mc);
             if (!autoExp.isEnabled()) {
                 ExperimentSolver.reset();
                 return;

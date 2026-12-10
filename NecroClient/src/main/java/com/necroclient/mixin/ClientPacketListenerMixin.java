@@ -6,8 +6,6 @@ import com.necroclient.shady.ShadyAddonsManager;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientPacketListener;
 import net.minecraft.core.particles.ParticleTypes;
-import net.minecraft.network.protocol.game.ClientboundContainerSetContentPacket;
-import net.minecraft.network.protocol.game.ClientboundContainerSetSlotPacket;
 import net.minecraft.network.protocol.game.ClientboundExplodePacket;
 import net.minecraft.network.protocol.game.ClientboundLevelParticlesPacket;
 import net.minecraft.network.protocol.game.ClientboundPlayerPositionPacket;
@@ -101,15 +99,5 @@ public abstract class ClientPacketListenerMixin {
         } else if (mm.muteThunder.getValue() && (soundId.contains("lightning") || soundId.contains("thunder"))) {
             ci.cancel();
         }
-    }
-
-    @Inject(method = "handleContainerSetSlot", at = @At("TAIL"))
-    private void necroclient$onContainerSetSlot(ClientboundContainerSetSlotPacket packet, CallbackInfo ci) {
-        ShadyAddonsManager.onContainerSetSlot(packet.getContainerId(), packet.getSlot(), packet.getItem());
-    }
-
-    @Inject(method = "handleContainerContent", at = @At("TAIL"))
-    private void necroclient$onContainerContent(ClientboundContainerSetContentPacket packet, CallbackInfo ci) {
-        ShadyAddonsManager.onContainerContent(packet.containerId());
     }
 }
